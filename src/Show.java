@@ -26,11 +26,14 @@ public class Show {
         }
     }
     public void replaceActor (Actor newActor, String replacedActorSurname) {
-        boolean isRemoved = listOfActors.removeIf(actor -> actor.getSurname() == replacedActorSurname); // возвращает true если условие выполнено и элемент удалён. Нашёл инфу на сайте https://www.w3schools.com/java/ref_arraylist_removeif.asp
+        boolean isRemoved = listOfActors.removeIf(actor -> actor.getSurname().equals(replacedActorSurname)); // возвращает true если условие выполнено и элемент удалён. Нашёл инфу на сайте https://www.w3schools.com/java/ref_arraylist_removeif.asp
         if (isRemoved) {
             listOfActors.add(newActor);
         } else {
             System.out.println("Актер с такой фамилией не является частью спектакля!");
         }
+    }
+    public void printDirectorInfo () {
+        System.out.println(director);
     }
 }

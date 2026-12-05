@@ -9,10 +9,9 @@ public class Director extends  Person {
     @Override
     public String toString() {
         return "Director{" +
-                "name=" + getName() + '\'' +
-                "surname=" + getSurname() + '\'' +
-                "numberOfShows=" + numberOfShows +
-                "numberOfShows=" + numberOfShows +
+                "name='" + getName() + '\'' +
+                ", surname='" + getSurname() + '\'' +
+                ", numberOfShows=" + numberOfShows +
                 ", gender=" + gender +
                 '}';
     }

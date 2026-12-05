@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class Main {
+public class Theatre {
 
     public static void main(String[] args) {
         Actor actor1 = new Actor("Василий", "Г.", genders.MALE, 138);
@@ -22,12 +22,14 @@ public class Main {
         show.printAllActors();
         opera.printAllActors();
         ballet.printAllActors();
-        show.replaceActor(actor3, "С."); //замена актера
+        show.replaceActor(actor2, "С."); //замена актера
         show.printAllActors(); //вывод после изменения
         opera.replaceActor(actor1, "Скриликс"); //попытка удаления несуществующего актера
 
         opera.printLibrettoText(); //вывод либретто для оперы
 
         ballet.printLibrettoText(); //вывод либретто для балета
+
+        show.printDirectorInfo(); // вывод информации о режиссере
     }
 }

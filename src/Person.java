@@ -28,7 +28,7 @@ public class Person {
         if (o == null || getClass() != o.getClass()) return false;
         Person person = (Person) o;
         return Objects.equals(getName(), person.getName()) && Objects.equals(getSurname(),
-                person.getSurname()) && getGender() == person.getGender();
+                person.getSurname());
     }
 
     @Override
